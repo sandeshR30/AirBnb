@@ -18,6 +18,7 @@ exports.postAddHome = (req, res , next)=>{
   }
 
   const photo = req.file.path;
+  console.log(req.file.path);
   const home = new Home({ houseName , price , location , rating , photo ,description  ,id});
   home.save().then(()=>{
     console.log('home saved successfully');

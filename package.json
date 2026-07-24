@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "nodemon app.js"
+    "start": "node app.js",
+    "dev": "nodemon app.js"
   },
   "keywords": [],
   "author": "",
@@ -16,6 +17,7 @@
     "bcryptjs": "^3.0.3",
     "body-parser": "^2.2.1",
     "bson": "^7.2.0",
+    "cloudinary": "^1.41.3",
     "connect-mongodb-session": "^5.0.0",
     "dotenv": "^17.4.2",
     "ejs": "^3.1.10",
@@ -25,6 +27,7 @@
     "mongodb": "^7.2.0",
     "mongoose": "^9.1.2",
     "multer": "^2.1.1",
+    "multer-storage-cloudinary": "^4.0.0",
     "mysql2": "^3.16.0"
   },
   "devDependencies": {
